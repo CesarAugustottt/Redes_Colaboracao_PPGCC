@@ -30,4 +30,4 @@ metricas:
 
 # Remove imagens e resultados gerados para recomeçar do zero
 limpar:
-	rm -rf imagens/* 
+	rm -rf imagens/* resultados/*

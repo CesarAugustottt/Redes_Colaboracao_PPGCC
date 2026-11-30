@@ -1,0 +1,460 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d6" for="node" attr.name="categoria" attr.type="string"/>
+<key id="d5" for="node" attr.name="pais" attr.type="string"/>
+<key id="d4" for="node" attr.name="instituicao" attr.type="string"/>
+<key id="d3" for="node" attr.name="citacoes" attr.type="long"/>
+<key id="d2" for="node" attr.name="n_publicacoes" attr.type="long"/>
+<key id="d1" for="node" attr.name="ppgcc" attr.type="boolean"/>
+<key id="d0" for="node" attr.name="nome" attr.type="string"/>
+<graph edgedefault="undirected"><node id="A5041783114">
+  <data key="d0">André Luiz Carvalho Ottoni</data>
+  <data key="d1">True</data>
+  <data key="d2">86</data>
+  <data key="d3">593</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5084081999">
+  <data key="d0">Valéria de Carvalho Santos</data>
+  <data key="d1">True</data>
+  <data key="d2">19</data>
+  <data key="d3">87</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5027728068">
+  <data key="d0">Tiago Garcia de Senna Carneiro</data>
+  <data key="d1">True</data>
+  <data key="d2">39</data>
+  <data key="d3">478</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5058053632">
+  <data key="d0">Vander Luis de Souza Freitas</data>
+  <data key="d1">True</data>
+  <data key="d2">52</data>
+  <data key="d3">317</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5068098943">
+  <data key="d0">Jadson Castro Gertrudes</data>
+  <data key="d1">True</data>
+  <data key="d2">32</data>
+  <data key="d3">710</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5011988914">
+  <data key="d0">Guillermo Cámara Chávez</data>
+  <data key="d1">True</data>
+  <data key="d2">69</data>
+  <data key="d3">2040</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5011076740">
+  <data key="d0">Anderson Almeida Ferreira</data>
+  <data key="d1">True</data>
+  <data key="d2">61</data>
+  <data key="d3">2239</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5085041285">
+  <data key="d0">Saul Emanuel Delabrida Silva</data>
+  <data key="d1">True</data>
+  <data key="d2">107</data>
+  <data key="d3">578</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5061250123">
+  <data key="d0">Marco Antonio Moreira de Carvalho</data>
+  <data key="d1">True</data>
+  <data key="d2">32</data>
+  <data key="d3">320</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5065182907">
+  <data key="d0">Luciano Perdigao Cota</data>
+  <data key="d1">True</data>
+  <data key="d2">77</data>
+  <data key="d3">781</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5100363287">
+  <data key="d0">Pedro Henrique Lopes Silva</data>
+  <data key="d1">True</data>
+  <data key="d2">47</data>
+  <data key="d3">885</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5006915301">
+  <data key="d0">Marcone Jamilson Freitas Souza</data>
+  <data key="d1">True</data>
+  <data key="d2">240</data>
+  <data key="d3">2773</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5069707894">
+  <data key="d0">Puca Huachi Vaz Penna</data>
+  <data key="d1">True</data>
+  <data key="d2">40</data>
+  <data key="d3">1524</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5037057466">
+  <data key="d0">Carlos Henrique Gomes Ferreira</data>
+  <data key="d1">True</data>
+  <data key="d2">65</data>
+  <data key="d3">656</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5038369233">
+  <data key="d0">Ivair Ramos Silva</data>
+  <data key="d1">True</data>
+  <data key="d2">54</data>
+  <data key="d3">474</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5055102966">
+  <data key="d0">Rodrigo César Pedrosa Silva</data>
+  <data key="d1">True</data>
+  <data key="d2">78</data>
+  <data key="d3">1800</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5085777231">
+  <data key="d0">Reinaldo Silva Fortes</data>
+  <data key="d1">True</data>
+  <data key="d2">29</data>
+  <data key="d3">64</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5002610954">
+  <data key="d0">Alan Kardek Rêgo Segundo</data>
+  <data key="d1">True</data>
+  <data key="d2">82</data>
+  <data key="d3">276</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5089291101">
+  <data key="d0">Rafael Alves Bonfim de Queiroz</data>
+  <data key="d1">True</data>
+  <data key="d2">59</data>
+  <data key="d3">295</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5021300796">
+  <data key="d0">Luiz Carlos Bambirra Torres</data>
+  <data key="d1">True</data>
+  <data key="d2">70</data>
+  <data key="d3">457</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5067556320">
+  <data key="d0">Ricardo Augusto Rabelo Oliveira</data>
+  <data key="d1">True</data>
+  <data key="d2">175</data>
+  <data key="d3">2312</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5015111666">
+  <data key="d0">Gladston Juliano Prates Moreira</data>
+  <data key="d1">True</data>
+  <data key="d2">94</data>
+  <data key="d3">1271</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5015109379">
+  <data key="d0">Fernanda Sumika Hojo de Souza</data>
+  <data key="d1">True</data>
+  <data key="d2">85</data>
+  <data key="d3">1039</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5061049872">
+  <data key="d0">Rodrigo Geraldo Ribeiro</data>
+  <data key="d1">True</data>
+  <data key="d2">61</data>
+  <data key="d3">160</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5015475283">
+  <data key="d0">Eduardo José da Silva Luz</data>
+  <data key="d1">True</data>
+  <data key="d2">105</data>
+  <data key="d3">3448</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5076119699">
+  <data key="d0">Daniel Ludovico Guidoni</data>
+  <data key="d1">True</data>
+  <data key="d2">141</data>
+  <data key="d3">1971</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<node id="A5040077481">
+  <data key="d0">Andrea Gomes Campos</data>
+  <data key="d1">True</data>
+  <data key="d2">496</data>
+  <data key="d3">1341</data>
+  <data key="d4">Universidade Federal de Ouro Preto</data>
+  <data key="d5">BR</data>
+  <data key="d6">PPGCC</data>
+</node>
+<edge source="A5041783114" target="A5015111666">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5041783114" target="A5015475283">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5041783114" target="A5084081999">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5084081999" target="A5002610954">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5084081999" target="A5015111666">
+  <data key="d7">3</data>
+</edge>
+<edge source="A5084081999" target="A5015475283">
+  <data key="d7">4</data>
+</edge>
+<edge source="A5084081999" target="A5100363287">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5084081999" target="A5061049872">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5084081999" target="A5085777231">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5058053632" target="A5015109379">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5058053632" target="A5076119699">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5058053632" target="A5015475283">
+  <data key="d7">16</data>
+</edge>
+<edge source="A5058053632" target="A5068098943">
+  <data key="d7">3</data>
+</edge>
+<edge source="A5058053632" target="A5100363287">
+  <data key="d7">4</data>
+</edge>
+<edge source="A5058053632" target="A5015111666">
+  <data key="d7">14</data>
+</edge>
+<edge source="A5058053632" target="A5055102966">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5058053632" target="A5038369233">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5068098943" target="A5002610954">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5068098943" target="A5040077481">
+  <data key="d7">3</data>
+</edge>
+<edge source="A5068098943" target="A5085041285">
+  <data key="d7">3</data>
+</edge>
+<edge source="A5068098943" target="A5085777231">
+  <data key="d7">3</data>
+</edge>
+<edge source="A5068098943" target="A5015475283">
+  <data key="d7">4</data>
+</edge>
+<edge source="A5068098943" target="A5100363287">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5068098943" target="A5015111666">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5011988914" target="A5015475283">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5011988914" target="A5100363287">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5011076740" target="A5015111666">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5011076740" target="A5015475283">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5011076740" target="A5085777231">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5085041285" target="A5040077481">
+  <data key="d7">18</data>
+</edge>
+<edge source="A5085041285" target="A5067556320">
+  <data key="d7">30</data>
+</edge>
+<edge source="A5085041285" target="A5006915301">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5085041285" target="A5085777231">
+  <data key="d7">10</data>
+</edge>
+<edge source="A5085041285" target="A5076119699">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5085041285" target="A5015475283">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5085041285" target="A5061250123">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5065182907" target="A5006915301">
+  <data key="d7">40</data>
+</edge>
+<edge source="A5065182907" target="A5055102966">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5100363287" target="A5002610954">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5100363287" target="A5015111666">
+  <data key="d7">23</data>
+</edge>
+<edge source="A5100363287" target="A5015475283">
+  <data key="d7">25</data>
+</edge>
+<edge source="A5100363287" target="A5040077481">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5100363287" target="A5055102966">
+  <data key="d7">5</data>
+</edge>
+<edge source="A5100363287" target="A5085777231">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5006915301" target="A5015111666">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5006915301" target="A5015475283">
+  <data key="d7">6</data>
+</edge>
+<edge source="A5006915301" target="A5040077481">
+  <data key="d7">9</data>
+</edge>
+<edge source="A5006915301" target="A5015109379">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5006915301" target="A5055102966">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5006915301" target="A5069707894">
+  <data key="d7">18</data>
+</edge>
+<edge source="A5037057466" target="A5015111666">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5038369233" target="A5015111666">
+  <data key="d7">3</data>
+</edge>
+<edge source="A5038369233" target="A5015475283">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5055102966" target="A5040077481">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5055102966" target="A5015111666">
+  <data key="d7">5</data>
+</edge>
+<edge source="A5055102966" target="A5015475283">
+  <data key="d7">5</data>
+</edge>
+<edge source="A5085777231" target="A5040077481">
+  <data key="d7">3</data>
+</edge>
+<edge source="A5085777231" target="A5061049872">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5002610954" target="A5015111666">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5002610954" target="A5015475283">
+  <data key="d7">2</data>
+</edge>
+<edge source="A5089291101" target="A5040077481">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5089291101" target="A5015111666">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5089291101" target="A5015475283">
+  <data key="d7">1</data>
+</edge>
+<edge source="A5067556320" target="A5040077481">
+  <data key="d7">19</data>
+</edge>
+<edge source="A5067556320" target="A5015475283">
+  <data key="d7">3</data>
+</edge>
+<edge source="A5015111666" target="A5015475283">
+  <data key="d7">58</data>
+</edge>
+<edge source="A5015111666" target="A5040077481">
+  <data key="d7">3</data>
+</edge>
+<edge source="A5015109379" target="A5076119699">
+  <data key="d7">49</data>
+</edge>
+<edge source="A5015475283" target="A5040077481">
+  <data key="d7">5</data>
+</edge>
+</graph></graphml>

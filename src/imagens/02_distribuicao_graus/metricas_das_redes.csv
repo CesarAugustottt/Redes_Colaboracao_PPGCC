@@ -1,0 +1,3 @@
+﻿Rede,Nº de nós,Nº de arestas,Grau médio <k>,Grau máximo,Coeficiente de clusterização médio,Heterogeneidade κ = <k²>/<k>²
+Rede interna (PPGCC),27.0,69.0,5.111,16.0,0.5044,1.642
+Rede completa,2340.0,15722.0,13.438,258.0,0.8778,3.813

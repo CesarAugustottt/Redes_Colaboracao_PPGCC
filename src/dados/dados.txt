@@ -1,0 +1,28 @@
+Nome					openalex_id
+Alan Kardek Rêgo Segundo        https://openalex.org/A5002610954
+Anderson Almeida Ferreira       https://openalex.org/A5011076740
+André Luiz Carvalho Ottoni		https://openalex.org/A5041783114
+Andrea Gomes Campos 			https://openalex.org/A5040077481
+Carlos Henrique Gomes Ferreira		https://openalex.org/A5037057466
+Daniel Ludovico Guidoni 		https://openalex.org/A5076119699
+Eduardo José da Silva Luz		https://openalex.org/A5015475283
+Fernanda Sumika Hojo de Souza		https://openalex.org/A5015109379
+Gladston Juliano Prates Moreira		https://openalex.org/A5015111666
+Guillermo Cámara Chávez			https://openalex.org/A5011988914
+Ivair Ramos Silva			https://openalex.org/A5038369233
+Jadson Castro Gertrudes			https://openalex.org/A5068098943
+Luciano Perdigao Cota			https://openalex.org/A5065182907
+Luiz Carlos Bambirra Torres		https://openalex.org/A5021300796
+Marco Antonio Moreira de Carvalho	https://openalex.org/A5061250123
+Marcone Jamilson Freitas Souza		https://openalex.org/A5006915301
+Pedro Henrique Lopes Silva		https://openalex.org/A5100363287
+Puca Huachi Vaz Penna			https://openalex.org/A5069707894
+Rafael Alves Bonfim de Queiroz  https://openalex.org/A5089291101
+Reinaldo Silva Fortes			https://openalex.org/A5085777231
+Ricardo Augusto Rabelo Oliveira		https://openalex.org/A5067556320
+Rodrigo César Pedrosa Silva		https://openalex.org/A5055102966
+Rodrigo Geraldo Ribeiro			https://openalex.org/A5061049872
+Saul Emanuel Delabrida Silva		https://openalex.org/A5085041285
+Tiago Garcia de Senna Carneiro      https://openalex.org/A5027728068
+Valéria de Carvalho Santos          https://openalex.org/A5084081999
+Vander Luis de Souza Freitas		https://openalex.org/A5058053632

@@ -1,0 +1,28 @@
+Nome					            openalex_id
+Alan Kardek Rêgo Segundo            A5002610954
+Anderson Almeida Ferreira           A5011076740
+André Luiz Carvalho Ottoni		    A5041783114
+Andrea Gomes Campos 			    A5040077481
+Carlos Henrique Gomes Ferreira		A5037057466
+Daniel Ludovico Guidoni 		    A5076119699
+Eduardo José da Silva Luz		    A5015475283
+Fernanda Sumika Hojo de Souza		A5015109379
+Gladston Juliano Prates Moreira		A5015111666
+Guillermo Cámara Chávez			    A5011988914
+Ivair Ramos Silva			        A5038369233
+Jadson Castro Gertrudes			    A5068098943
+Luciano Perdigao Cota			    A5065182907
+Luiz Carlos Bambirra Torres		    A5021300796
+Marco Antonio Moreira de Carvalho	A5061250123
+Marcone Jamilson Freitas Souza		A5006915301
+Pedro Henrique Lopes Silva		    A5100363287
+Puca Huachi Vaz Penna		        A5069707894
+Rafael Alves Bonfim de Queiroz      A5089291101
+Reinaldo Silva Fortes			    A5085777231
+Ricardo Augusto Rabelo Oliveira		A5067556320
+Rodrigo César Pedrosa Silva		    A5055102966
+Rodrigo Geraldo Ribeiro			    A5061049872
+Saul Emanuel Delabrida Silva		A5085041285
+Tiago Garcia de Senna Carneiro      A5027728068
+Valéria de Carvalho Santos          A5084081999
+Vander Luis de Souza Freitas		A5058053632

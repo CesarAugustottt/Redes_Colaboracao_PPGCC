@@ -1,0 +1,32 @@
+Quem são os nós (professores) mais influentes da rede e como o número de coautorias está distribuído entre eles?
+	Identificação do Hub;
+	Construção da distribuição de graus.
+	
+Os professores altamente conectados tendem a publicar com outros professores igualmente influentes ou com pesquisadores menos conectados?
+	Análise da correlação de graus.
+
+Quais professores atuam como "pontes" conectando laboratórios ou áreas de pesquisa distintas?
+	Cálculo do Betweenness.
+	
+Quem são os nós (pesquisadores) que possuem maior número de publicação?
+
+
+Quais professores possuem mais contatos fora da UFOP?
+Quais professores possuem mais contatos internacionais?
+
+Quais professores possuem contatos mais relevantes entre laboratórios?
+
+Os contatos mais importantes de cada professor estão dentro da UFOP? Onde estão?
+
+
+Quais são os grupos/comunidades detectados na rede?
+	Detectar comunidades;
+	Comparação da comunidades detectada com os laboratórios reais no PPGCC.
+
+
+O que acontece com a rede em caso de desligamento/aposentadoria de um docente central?
+	Análise da Robustez da Rede.
+
+Quais são os nós mais influentes?
+
+
