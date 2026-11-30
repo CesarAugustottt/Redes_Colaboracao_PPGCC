@@ -1,0 +1,3 @@
+Matérias de Algoritmos e Otimização
+Matérias de Inteligência Artificial e Ciência de Dados
+Matérias de Sistemas Computacionais
